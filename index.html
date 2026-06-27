@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elitsa - Online Shopping for Men, Women, Kids & Toys</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="https://www.myntra.com/assets/img/logo-white.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- --- HEADER --- -->
+    <header>
+        <div class="header-left">
+            <!-- Geometric overlapping 'E' logo with gradients for Elitsa -->
+            <div class="logo-wrapper">
+                <a class="logo-link" id="logo-home-btn" href="index.html">
+                    <div class="logo-container">
+                        <svg viewBox="0 0 100 100" width="100%" height="100%">
+                            <defs>
+                                <linearGradient id="pinkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#FC8862" />
+                                    <stop offset="100%" stop-color="#fd913c" />
+                                </linearGradient>
+                                <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#fd913c" />
+                                    <stop offset="100%" stop-color="#ff007f" />
+                                </linearGradient>
+                            </defs>
+                            <path d="M20,15 L35,15 L35,85 L20,85 Z" fill="url(#pinkGrad)" />
+                            <path d="M35,15 L80,15 L75,30 L35,30 Z" fill="url(#orangeGrad)" opacity="0.95" />
+                            <path d="M35,47 L70,47 L65,62 L35,62 Z" fill="url(#orangeGrad)" opacity="0.9" />
+                            <path d="M35,70 L80,70 L75,85 L35,85 Z" fill="url(#pinkGrad)" opacity="0.95" />
+                        </svg>
+                    </div>
+                    <span class="logo-brand-name">Elitsa</span>
+                </a>
+                <span class="logo-tagline">Elite your day</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-btn active">Home</a></li>
+                <li><a href="category.html?c=men" class="nav-btn" data-category="men">Men's Wear</a></li>
+                <li><a href="category.html?c=women" class="nav-btn" data-category="women">Women's Wear</a></li>
+                <li><a href="category.html?c=kids" class="nav-btn" data-category="kids">Kid's Toys</a></li>
+            </ul>
+        </div>
+
+        <div class="header-center">
+            <div class="search-container">
+                <svg class="search-icon" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <input type="text" id="search-input" placeholder="Search for products, brands and more">
+            </div>
+        </div>
+
+        <div class="header-right">
+            <a href="profile.html" class="header-action" id="profile-nav-btn">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                <span id="profile-text">Profile</span>
+            </a>
+            <a href="wishlist.html" class="header-action" id="wishlist-nav-btn">
+                <div class="action-icon-wrapper">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                    <span class="nav-badge" id="wishlist-count">0</span>
+                </div>
+                <span>Wishlist</span>
+            </a>
+            <a href="bag.html" class="header-action" id="bag-nav-btn">
+                <div class="action-icon-wrapper">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="nav-badge" id="bag-count">0</span>
+                </div>
+                <span>Bag</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- --- MAIN AREA --- -->
+    <main>
+        <!-- Home View -->
+        <section id="home-view" class="view-section active">
+            <!-- Hero banner slider / main banner -->
+            <div class="hero-section">
+                <div class="hero-slide active">
+                    <img src="assets/fashion_banner.jpg" alt="Elitsa Summer Collection" class="hero-img">
+                    <div class="hero-content">
+                        <h2>Sizzling Summer Collection</h2>
+                        <p>Up to 50% Off on Top Brands</p>
+                        <a class="btn-primary shop-now-btn" href="category.html?c=men" style="text-decoration: none; text-align: center; line-height: 20px;">SHOP NOW</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Categories Section -->
+            <section class="home-categories">
+                <h3 class="section-title">Shop by Category</h3>
+                <div class="categories-grid">
+                    <a class="category-card" href="category.html?c=men" style="display: block; text-decoration: none;">
+                        <img src="https://images.unsplash.com/photo-1490367532201-b9bc1dc483f6?auto=format&fit=crop&w=500&q=80" alt="Men's Wear">
+                        <div class="category-info">
+                            <h4>Men's Wear</h4>
+                            <p>Trending Shirts, Jackets & Jeans</p>
+                            <span class="explore-link">Explore Now &rarr;</span>
+                        </div>
+                    </a>
+                    <a class="category-card" href="category.html?c=women" style="display: block; text-decoration: none;">
+                        <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=500&q=80" alt="Women's Wear">
+                        <div class="category-info">
+                            <h4>Women's Wear</h4>
+                            <p>Elegant Dresses, Coats & Accessories</p>
+                            <span class="explore-link">Explore Now &rarr;</span>
+                        </div>
+                    </a>
+                    <a class="category-card" href="category.html?c=kids" style="display: block; text-decoration: none;">
+                        <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=500&q=80" alt="Kid's Toys">
+                        <div class="category-info">
+                            <h4>Kid's Toys</h4>
+                            <p>Educational Toys, Plushies & Games</p>
+                            <span class="explore-link">Explore Now &rarr;</span>
+                        </div>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Featured/Trending Section -->
+            <section class="trending-section">
+                <h3 class="section-title">Trending Now</h3>
+                <div class="product-grid" id="trending-grid">
+                    <!-- Loaded dynamically via JS -->
+                </div>
+            </section>
+            
+            <!-- Trust Badges -->
+            <section class="trust-badges">
+                <div class="badge-item">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 12V8H4v4M4 12v6a2 2 0 002 2h12a2 2 0 002-2v-6M4 12h16M12 4v4"></path></svg>
+                    <h5>Free Delivery</h5>
+                    <p>On orders above ₹999</p>
+                </div>
+                <div class="badge-item">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 8H17"></path></svg>
+                    <h5>Easy 15 Day Returns</h5>
+                    <p>No questions asked</p>
+                </div>
+                <div class="badge-item">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-3.066 3.42 3.42 0 00-1.946 3.066zM16.165 4.697a3.42 3.42 0 01-1.946-3.066 3.42 3.42 0 011.946 3.066zM12 21a9 9 0 110-18 9 9 0 010 18z"></path></svg>
+                    <h5>100% Original</h5>
+                    <p>Direct from top brands</p>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <!-- --- FOOTER --- -->
+    <footer>
+        <div class="footer-links">
+            <a href="#">FAQ</a>
+            <a href="#">Terms &amp; Conditions</a>
+            <a href="#">Terms of Use</a>
+            <a href="#">Track Orders</a>
+            <a href="#">Shipping</a>
+            <a href="#">Cancellation</a>
+            <a href="#">Returns</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+        <div class="footer-copyright">
+            © 2026 www.elitsa.com. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Checkout - Elitsa</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="https://www.myntra.com/assets/img/logo-white.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- --- HEADER --- -->
+    <header>
+        <div class="header-left">
+            <!-- Geometric overlapping 'E' logo with gradients for Elitsa -->
+            <div class="logo-wrapper">
+                <a class="logo-link" id="logo-home-btn" href="index.html">
+                    <div class="logo-container">
+                        <svg viewBox="0 0 100 100" width="100%" height="100%">
+                            <defs>
+                                <linearGradient id="pinkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#FC8862" />
+                                    <stop offset="100%" stop-color="#fd913c" />
+                                </linearGradient>
+                                <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#fd913c" />
+                                    <stop offset="100%" stop-color="#ff007f" />
+                                </linearGradient>
+                            </defs>
+                            <path d="M20,15 L35,15 L35,85 L20,85 Z" fill="url(#pinkGrad)" />
+                            <path d="M35,15 L80,15 L75,30 L35,30 Z" fill="url(#orangeGrad)" opacity="0.95" />
+                            <path d="M35,47 L70,47 L65,62 L35,62 Z" fill="url(#orangeGrad)" opacity="0.9" />
+                            <path d="M35,70 L80,70 L75,85 L35,85 Z" fill="url(#pinkGrad)" opacity="0.95" />
+                        </svg>
+                    </div>
+                    <span class="logo-brand-name">Elitsa</span>
+                </a>
+                <span class="logo-tagline">Elite your day</span>
+            </div>
+            <span style="margin-left: 20px; font-weight: 700; text-transform: uppercase; font-size: 14px; letter-spacing: 1px; color: var(--myntra-gray);">Secure Checkout</span>
+        </div>
+        <div class="header-right">
+            <a href="index.html" class="header-action">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                    <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                </svg>
+                <span>Shop</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- --- MAIN AREA --- -->
+    <main>
+        <div class="checkout-container">
+            
+            <!-- Standard layout (forms + summary) -->
+            <div class="checkout-layout">
+                
+                <!-- Left Forms -->
+                <div class="checkout-form-container">
+                    
+                    <!-- SECTION 1: LOGIN (Shows if user is logged out) -->
+                    <div id="login-section" style="display: none;">
+                        <h3 class="checkout-section-title">Step 1: Account Login</h3>
+                        
+                        <div class="login-card" style="box-shadow: none; border: 1px solid var(--myntra-border); border-radius: 4px; overflow: hidden; width: 100%; min-height: auto; max-width: 420px; margin: 0 auto 20px;">
+                            <div class="banner-container" style="height: 120px;">
+                                <img src="assets/fashion_banner.jpg" alt="Elitsa Fashion Banner">
+                            </div>
+                            
+                            <div class="form-slider" id="formSlider">
+                                <!-- SCREEN 1: MOBILE NUMBER -->
+                                <div class="form-screen" style="padding: 24px;">
+                                    <h2 class="screen-title" style="font-size: 16px;">Login <span>or</span> Signup</h2>
+                                    <div class="input-container" style="margin-bottom: 15px;">
+                                        <div class="phone-wrapper">
+                                            <span class="phone-prefix">+91</span>
+                                            <input type="text" id="phoneInput" placeholder="Mobile Number" maxlength="10" autocomplete="off">
+                                        </div>
+                                        <span class="error-message" id="phoneError" style="font-size: 9px; bottom: -12px;">Please enter a valid 10-digit mobile number.</span>
+                                    </div>
+                                    <p class="disclaimer-text" style="font-size: 10px; margin-bottom: 15px;">
+                                        By continuing, I agree to the <a href="#">Terms of Use</a> &amp; <a href="#">Privacy Policy</a>
+                                    </p>
+                                    <button class="btn-primary" id="continueBtn" disabled style="height: 40px; font-size: 12px;">CONTINUE</button>
+                                </div>
+
+                                <!-- SCREEN 2: OTP VERIFICATION -->
+                                <div class="form-screen" style="padding: 24px;">
+                                    <h2 class="screen-title" style="font-size: 16px;">Verify with OTP</h2>
+                                    <div class="otp-number-display" style="font-size: 12px; margin-bottom: 12px;">
+                                        <span>Sent to <b id="otpNumber">+91 99999 99999</b></span>
+                                        <span class="edit-number" id="editNumber">Edit</span>
+                                    </div>
+                                    <div class="otp-inputs" style="gap: 6px; margin-bottom: 15px;">
+                                        <input type="text" maxlength="1" pattern="[0-9]*" inputmode="numeric" autocomplete="off" style="width: 38px; height: 38px; font-size: 14px;">
+                                        <input type="text" maxlength="1" pattern="[0-9]*" inputmode="numeric" autocomplete="off" style="width: 38px; height: 38px; font-size: 14px;">
+                                        <input type="text" maxlength="1" pattern="[0-9]*" inputmode="numeric" autocomplete="off" style="width: 38px; height: 38px; font-size: 14px;">
+                                        <input type="text" maxlength="1" pattern="[0-9]*" inputmode="numeric" autocomplete="off" style="width: 38px; height: 38px; font-size: 14px;">
+                                    </div>
+                                    <div class="otp-timer" style="font-size: 11px; margin-bottom: 15px;">
+                                        Resend OTP in <span id="otpTimer">00:30</span>
+                                    </div>
+                                    <button class="resend-btn" id="resendBtn">RESEND OTP</button>
+                                    <div class="otp-actions">
+                                        <button class="btn-secondary" id="backBtn" style="height: 40px; font-size: 12px;">BACK</button>
+                                        <button class="btn-primary" id="verifyBtn" disabled style="height: 40px; font-size: 12px;">VERIFY OTP</button>
+                                    </div>
+                                </div>
+
+                                <!-- SCREEN 3: SUCCESS STATE -->
+                                <div class="form-screen success-screen checkout-success-container" style="padding: 24px; min-height: auto; border: none; box-shadow: none; margin: 0;">
+                                    <div class="success-icon-wrapper" style="width: 50px; height: 50px; margin-bottom: 12px;">
+                                        <svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" style="width: 24px; height: 24px;">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </div>
+                                    <h2 class="success-title" style="font-size: 18px;">Success!</h2>
+                                    <p class="success-msg" style="font-size: 11px; margin-bottom: 0;">
+                                        Logged in successfully.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- SECTION 2: SHIPPING & PAYMENT (Shows if logged in) -->
+                    <div id="payment-section" style="display: none;">
+                        <h3 class="checkout-section-title">Delivery Details</h3>
+                        <div class="form-grid">
+                            <div class="form-group full-width">
+                                <label for="ship-name">Full Name</label>
+                                <input type="text" id="ship-name" placeholder="John Doe" value="Karthik Kumar">
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="ship-address">Street Address</label>
+                                <input type="text" id="ship-address" placeholder="Flat / House No. / Street" value="12, Residency Road">
+                            </div>
+                            <div class="form-group">
+                                <label for="ship-city">City</label>
+                                <input type="text" id="ship-city" placeholder="Bengaluru" value="Bengaluru">
+                            </div>
+                            <div class="form-group">
+                                <label for="ship-pin">Pin Code</label>
+                                <input type="text" id="ship-pin" placeholder="560001" value="560001">
+                            </div>
+                        </div>
+                        
+                        <h3 class="checkout-section-title" style="margin-top: 30px;">Payment Options</h3>
+                        <div style="background-color: var(--myntra-light-gray); border-radius: 4px; padding: 15px; margin-bottom: 25px;">
+                            <label class="filter-checkbox-label" style="font-weight: 700;">
+                                <input type="radio" name="payment-method" checked style="accent-color: var(--myntra-pink); margin-right: 5px;"> Cash on Delivery (COD) / Pay on Delivery
+                            </label>
+                            <p style="font-size: 11px; color: var(--myntra-gray); margin-left: 22px; margin-top: 5px;">Pay with Cash/UPI at the time of delivery. Free of charges.</p>
+                        </div>
+
+                        <button class="btn-primary" id="complete-payment-btn" style="height: 48px; font-size: 14px;">PLACE ORDER</button>
+                    </div>
+
+                </div>
+                
+                <!-- Right Side Summary Card -->
+                <div class="checkout-summary-card" id="checkout-summary-card" style="display: none;">
+                    <h4>Price Breakdown</h4>
+                    <div class="summary-row">
+                        <span>Items Price</span>
+                        <span id="final-total-amount">₹0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Convenience Fee</span>
+                        <span style="color: #03a685; font-weight: 700;">FREE</span>
+                    </div>
+                    <hr>
+                    <div class="summary-row total-amount-row" style="margin-bottom: 0;">
+                        <span>Total Payable</span>
+                        <span id="final-total-amount-payable" style="color: var(--myntra-pink); font-size: 18px;">₹0</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Checkout Success State -->
+            <div class="checkout-success-container" id="checkout-success-screen" style="display: none;">
+                <div class="empty-icon-wrapper" style="background-color: rgba(3, 166, 133, 0.1);">
+                    <svg width="40" height="40" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-3.066 3.42 3.42 0 00-1.946 3.066zM16.165 4.697a3.42 3.42 0 01-1.946-3.066 3.42 3.42 0 011.946 3.066zM12 21a9 9 0 110-18 9 9 0 010 18z"></path></svg>
+                </div>
+                <h3>Order Placed Successfully!</h3>
+                <p>Thank you for shopping with Elitsa. Your Order ID is <b id="confirmed-order-id">EL000000</b>.</p>
+                <div style="display: flex; gap: 15px; justify-content: center;">
+                    <a href="profile.html" class="btn-primary shop-now-btn" style="text-decoration: none; text-align: center; line-height: 20px;">Track Order</a>
+                    <a href="index.html" class="btn-secondary" style="text-decoration: none; height: 44px; display: flex; align-items: center; justify-content: center; width: 180px;">Continue Shopping</a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- --- FOOTER --- -->
+    <footer>
+        <div class="footer-links">
+            <a href="#">FAQ</a>
+            <a href="#">Terms &amp; Conditions</a>
+            <a href="#">Terms of Use</a>
+            <a href="#">Track Orders</a>
+            <a href="#">Shipping</a>
+            <a href="#">Cancellation</a>
+            <a href="#">Returns</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+        <div class="footer-copyright">
+            © 2026 www.elitsa.com. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="app.js"></script>
+    <script>
+        // Update final payable dynamically on load
+        document.addEventListener('DOMContentLoaded', () => {
+            const totalAmt = document.getElementById('final-total-amount').textContent;
+            const finalPayable = document.getElementById('final-total-amount-payable');
+            if (finalPayable) finalPayable.textContent = totalAmt;
+        });
+    </script>
+</body>
+</html>
